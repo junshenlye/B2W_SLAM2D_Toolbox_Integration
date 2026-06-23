@@ -1,4 +1,4 @@
-# Go2 ROS2 Toolbox（中文说明）
+# B2W ROS2 Toolbox（中文说明）
 
 
 > 本文件为[英文原版 README](./README.md)的中文翻译，若有疑问请参考原文。
@@ -7,12 +7,12 @@
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Ubuntu%2020.04-orange.svg)](https://ubuntu.com/)
 
-本项目是为 Unitree Go2 EDU 机器人开发的 ROS2 工具箱，提供 SLAM 与导航能力，实现自主运行。
+本项目是为 Unitree B2W 机器人开发的 ROS2 工具箱，提供 SLAM 与导航能力，实现自主运行。
 
 如果觉得本项目有用，请点个 Star ⭐️ 支持一下！
 
 <div align="center">
-  <img src="asset/demo.gif" alt="Go2 ROS2 Toolbox Demo" width="100%" style="background-color: #1a1a1a;">
+  <img src="asset/demo.gif" alt="B2W ROS2 Toolbox Demo" width="100%" style="background-color: #1a1a1a;">
 </div>
 
 ## 🚀 功能特性
@@ -25,7 +25,7 @@
 
 ## 📋 前置条件
 
-> **⚠️ 注意：本仓库功能仅在 Go2 EDU 扩展坞自带计算机上测试通过，其他环境（如 PC 直连扩展坞）未验证。**
+> **⚠️ 注意：本仓库功能仅在 B2W 扩展坞自带计算机上测试通过，其他环境（如 PC 直连扩展坞）未验证。**
 
 开发与测试环境：
 
@@ -66,11 +66,11 @@ pip3 install transforms3d
 
 ```bash
 # 创建工作空间
-mkdir -p go2_ros2_ws/src
-cd go2_ros2_ws/src
+mkdir -p b2w_ros2_ws/src
+cd b2w_ros2_ws/src
 
 # 克隆本仓库
-git clone https://github.com/andy-zhuo-02/go2_ros2_toolbox.git
+git clone https://github.com/andy-zhuo-02/b2w_ros2_toolbox.git
 
 # 编译
 cd ..
@@ -86,7 +86,7 @@ colcon build
 source install/setup.bash
 
 # 启动机器人
-ros2 launch go2_core go2_startup.launch.py
+ros2 launch b2w_core b2w_startup.launch.py
 ```
 
 ### SLAM 操作
@@ -107,9 +107,9 @@ ros2 launch go2_core go2_startup.launch.py
 
 | 坐标系         | 说明           | 来源                   |
 | -------------- | -------------- | ---------------------- |
-| `/odom`      | 里程计坐标系   | Unitree Go2 里程计话题 |
+| `/odom`      | 里程计坐标系   | Unitree B2W 里程计话题 |
 | `/map`       | 地图坐标系     | SLAM Toolbox           |
-| `/base_link` | 机器人基座坐标 | Unitree Go2 里程计话题 |
+| `/base_link` | 机器人基座坐标 | Unitree B2W 里程计话题 |
 
 ### ROS 话题
 
@@ -138,7 +138,7 @@ ros2 launch go2_core go2_startup.launch.py
 
 ## 🙏 鸣谢
 
-- Unitree Robotics 提供 Go2 EDU 平台
+- Unitree Robotics 提供 B2W 平台
 - ROS2 社区的导航与 SLAM 工具
 - 本工具箱的贡献者与用户
 
@@ -146,7 +146,7 @@ ros2 launch go2_core go2_startup.launch.py
 
 如遇问题或有疑问，请：
 
-1. 查看 [Issues](https://github.com/andy-zhuo-02/go2_ros2_toolbox/issues) 页面
+1. 查看 [Issues](https://github.com/andy-zhuo-02/b2w_ros2_toolbox/issues) 页面
 2. 创建新 issue 并详细描述问题
 3. 附上系统信息与错误日志
 
